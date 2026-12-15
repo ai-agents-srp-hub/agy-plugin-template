@@ -1,0 +1,13 @@
+{
+  "name": "agy-plugin-template",
+  "displayName": "Antigravity Plugin Template",
+  "version": "1.0.0",
+  "description": "Google Antigravity 신규 Skill/Plugin 저장소 생성용 표준 템플릿",
+  "author": {
+    "name": "ai-agents-srp-hub"
+  },
+  "repository": "https://github.com/ai-agents-srp-hub/agy-plugin-template",
+  "license": "Apache-2.0",
+  "icon": "./assets/logo.svg",
+  "skills": "./.agents/skills"
+}
